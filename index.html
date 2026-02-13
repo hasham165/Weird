@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<style>
+body{
+text-align:center;
+font-family:Arial;
+background:pink;
+margin-top:100px;
+}
+button{
+padding:15px 25px;
+font-size:18px;
+margin:10px;
+border:none;
+border-radius:10px;
+}
+#yes{background:green;color:white;}
+#no{background:red;color:white;position:absolute;}
+</style>
+</head>
+
+<body>
+
+<h1>Bandri, will you be my api? ❤️</h1>
+
+<button id="yes" onclick="love()">Yes</button>
+<button id="no" onmouseover="move()">No</button>
+
+<script>
+function love(){
+document.body.innerHTML="<h1>Side ho 😂❤️</h1>";
+}
+
+function move(){
+var x=Math.random()*300;
+var y=Math.random()*300;
+document.getElementById("no").style.left=x+"px";
+document.getElementById("no").style.top=y+"px";
+}
+</script>
+
+</body>
+</html>
